@@ -1,11 +1,11 @@
 Welcome to the LockText wiki!
 
-h1. Wikiについて
+# Wikiについて
 
 Issue前の所感や目標などを記録します。
 手探りなので運用は随時見直します。
 
-h3. 現状所感(Issue候補)
+## 現状所感(Issue候補)
 
 * UIのJSフレームワーク化
 ** Nuxt+TypeScript+Pug ベース
@@ -19,7 +19,7 @@ h3. 現状所感(Issue候補)
     * header.passwordHint: string -> パスワードヒント
 * 複合枠にファイルを突っ込んだら情報を見れるようにする
 
-h3. 長期目標
+## 長期目標
 
 複雑になるので別プロジェクト化
 
