@@ -18,10 +18,12 @@ Issue前の所感や目標などを記録します。
     * header.tags: string[] -> タグ（長期目標用）
     * header.passwordHint: string -> パスワードヒント
   * フォーマットの拡張(v1.2)
-    * header.file -> ファイル暗号化の対応
-    * header.file.name -> オリジナルファイル名
-    * header.file.size -> ファイルサイズ
-    * header.file.hash -> MD5
+    * ファイル暗号化の対応
+      * header.type -> text or file
+      * header.file -> ファイル暗号化の対応
+        * header.file.name -> オリジナルファイル名
+        * header.file.size -> ファイルサイズ
+        * header.file.hash -> MD5
       * 複数ファイルの暗号化
 
 * 複合枠にファイルを突っ込んだら情報を見れるようにする
