@@ -17,7 +17,6 @@ Issue前の所感や目標などを記録します。
     * header.description: string -> 説明
     * header.tags: string[] -> タグ（長期目標用）
     * header.passwordHint: string -> パスワードヒント
-  * フォーマットの拡張(v1.2)
     * ファイル暗号化の対応
       * header.type -> text or file
       * header.file -> ファイル暗号化の対応
